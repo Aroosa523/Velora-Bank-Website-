@@ -48,7 +48,7 @@ Velora-Bank/
 
 1. Clone the repository
 
-git clone https://github.com/YOUR-USERNAME/Velora-Bank.git
+git clone https://github.com/Aroosa523/Velora-Bank.git
 
 2. Open the project
 
